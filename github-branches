@@ -1,0 +1,6 @@
+git branch -vv -a
+  bug-fix-typo                0992e0b [origin/bug-fix-typo] Fix typo in README.md
+* main                        433d096 [origin/main] Add merge_branches output for Task 7
+  remotes/origin/HEAD         -> origin/main
+  remotes/origin/bug-fix-typo 0992e0b Fix typo in README.md
+  remotes/origin/main         433d096 Add merge_branches output for Task 7
